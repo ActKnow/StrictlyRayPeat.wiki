@@ -21,3 +21,11 @@ Discovering Ray Peat has changed my life, but getting started can be tricky. The
 * Food containing large amount of PUFA (Polyunsaturated Fat) such as vegetable oil, fish
 * Food irritates the intestine such as onion, garlic (depending on the person)
 
+Here is a simple footnote[^1].
+
+A footnote can also have multiple lines[^2].  
+
+You can also use words, to fit your writing style more closely[^note].
+
+[^1]: My reference.
+
